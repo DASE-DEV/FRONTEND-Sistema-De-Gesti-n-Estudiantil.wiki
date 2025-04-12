@@ -1,6 +1,6 @@
 # EduLIM - Plataforma integral de gestión educativa para el Instituto ELIM.
 
-# Tecnología del FrFramework: Angular 17
+# Tecnología del Frontend: Angular 17
 
 Paradigma: Standalone components (sin NgModules)
 
